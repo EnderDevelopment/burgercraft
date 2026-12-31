@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "burgermod",
+  "version": "1.0.0",
+  "name": "Burger Mod",
+  "description": "Adds a tasty burger to Minecraft.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.burgermod.BurgerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
